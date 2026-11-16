@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.bypass"
+    android:sharedUserId="android.uid.system">
+
+    <application
+        android:label="@string/bypass_charging_name"
+        android:icon="@drawable/ic_bypass_charging"
+        android:directBootAware="true">
+
+        <service
+            android:name=".BypassTileService"
+            android:icon="@drawable/ic_bypass_charging"
+            android:label="@string/bypass_charging_tile_title"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+    </application>
+</manifest>

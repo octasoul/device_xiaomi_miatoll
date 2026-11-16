@@ -1,0 +1,2 @@
+# Battery bypass
+sys.battery.bypass                      u:object_r:sys_battery_bypass_prop:s0

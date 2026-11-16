@@ -19,3 +19,12 @@ on init && property:ro.boot.product.hardware.sku=nfc
 on post-fs-data && property:ro.boot.product.hardware.sku=nfc
     mkdir /data/vendor/nfc 0770 nfc nfc
     mkdir /data/vendor/nfc/param 0770 nfc nfc
+
+# Bypass Charging
+on property:sys.battery.bypass=1
+    write /sys/class/power_supply/battery/input_suspend 0
+    write /sys/class/power_supply/battery/charging_enabled 0
+
+on property:sys.battery.bypass=0
+    write /sys/class/power_supply/battery/input_suspend 0
+    write /sys/class/power_supply/battery/charging_enabled 1

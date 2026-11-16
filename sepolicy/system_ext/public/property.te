@@ -1,0 +1,4 @@
+system_public_prop(sys_battery_bypass_prop)
+
+get_prop(vendor_init, sys_battery_bypass_prop)
+get_prop(shell, sys_battery_bypass_prop)

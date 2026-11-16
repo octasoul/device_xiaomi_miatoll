@@ -1,0 +1,2 @@
+# Allow system_app to toggle battery bypass property
+set_prop(system_app, sys_battery_bypass_prop)

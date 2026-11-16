@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="bypass_charging_name">Bypass Charging</string>
+    <string name="bypass_charging_tile_title">Bypass Charging</string>
+    <string name="bypass_charging_active">Active</string>
+    <string name="bypass_charging_disabled">Disabled</string>
+</resources>
